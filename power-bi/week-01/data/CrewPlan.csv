@@ -1,0 +1,7 @@
+WeekStart,Crew,ProjectID,ProjectName,AvailableHours,ScheduledHours
+2027-01-04,North Line,CP-101,Oak Ridge feeder renewal,160,184
+2027-01-04,South Line,CP-102,Harbor circuit upgrade,120,112
+2027-01-04,Civil,CP-103,Station access improvements,160,136
+2027-01-11,North Line,CP-101,Oak Ridge feeder renewal,160,128
+2027-01-11,South Line,CP-102,Harbor circuit upgrade,120,116
+2027-01-11,Civil,CP-103,Station access improvements,160,144

@@ -1,0 +1,4 @@
+option,customers,capital_usd,annual_system_cost_usd,annual_customer_energy_usd,annual_emissions_tco2e,feasibility
+Gas main replacement,100,2400000,55000,160000,420,unverified
+Targeted electrification,100,3100000,40000,145000,190,unverified
+Networked geothermal,100,4600000,65000,95000,110,unverified

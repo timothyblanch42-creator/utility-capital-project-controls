@@ -1,0 +1,4 @@
+option,discount_rate,years,capital_multiplier,energy_multiplier,capital_usd,system_pv_cost_usd,customer_energy_pv_usd,combined_pv_cost_usd,annual_energy_per_customer_usd,lifetime_emissions_tco2e,feasibility
+Gas main replacement,0.06,20,1,1,2400000.0,3030845.67,1835187.39,4866033.06,1600.0,8400.0,unverified
+Targeted electrification,0.06,20,1,1,3100000.0,3558796.85,1663138.58,5221935.43,1450.0,3800.0,unverified
+Networked geothermal,0.06,20,1,1,4600000.0,5345544.88,1089642.52,6435187.39,950.0,2200.0,unverified

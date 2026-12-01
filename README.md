@@ -63,3 +63,8 @@ The portfolio dashboard summarizes:
 I developed this project while building my knowledge of the energy and utilities industry and the financial and operational processes behind major infrastructure programs.
 
 My goal is to apply my Business and Finance background to opportunities in utility operations, project management, project controls, contract management, and financial analysis.
+
+## Related portfolio projects
+
+- [Energy infrastructure portfolio](energy-portfolio/README.md) – Excel gas main estimator and a Python model comparing three investment alternatives using simulated data.
+- [Power BI practice: utility crew scheduling](power-bi/week-01/README.md) – Week 1 exercise with a two-week crew schedule, DAX measures and a planning decision.
