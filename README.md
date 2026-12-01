@@ -69,3 +69,4 @@ My goal is to apply my Business and Finance background to opportunities in utili
 - [Energy infrastructure portfolio](energy-portfolio/README.md) – Excel gas main estimator and a Python model comparing three investment alternatives using simulated data.
 - [Power BI practice: utility crew scheduling](power-bi/week-01/README.md) – Week 1 exercise with a two-week crew schedule, DAX measures and a planning decision.
 - [Commercial construction bid leveling](procurement/bid-leveling/README.md): Excel work sample comparing fictional subcontractor quotes and tracking approved changes.
+- [Solar and storage site screening](renewables/solar-site-screening/README.md): simulated parcel comparison, diligence priorities and spending decision.
